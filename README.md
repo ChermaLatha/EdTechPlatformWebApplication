@@ -708,4 +708,3 @@ TC10 – Logout functionality
 
 PASSED
 
-**Before submitting:** Verify that the folder structure and report filenames match your actual repository. I have documented all 10 test cases as passed based on your confirmation, without claiming that all supported browsers have been independently tested. The documentation also includes the actual challenges and solutions encountered during your automation development.
