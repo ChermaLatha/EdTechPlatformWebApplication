@@ -1,0 +1,80 @@
+2026-11-29 14:19:13 - INFO - TC01: Verify whether the GUVI URL is valid
+2026-11-29 14:19:15 - INFO - GUVI application launched
+2026-11-29 14:19:15 - INFO - Actual URL: https://www.guvi.in/
+2026-11-29 14:19:15 - INFO - TC01 PASSED: Application loaded successfully
+2026-11-29 14:19:19 - INFO - TC02: Verify the webpage title
+2026-11-29 14:19:20 - INFO - Expected title: GUVI | Learn to code in your native language
+2026-11-29 14:19:20 - INFO - Actual title: HCL GUVI | Learn to code in your native language
+2026-11-29 14:19:20 - ERROR - TC02 FAILED
+Traceback (most recent call last):
+  File "C:\Users\ajayk\PycharmProjects\GuviWebApplication\Testcases\test_home_page.py", line 63, in test_verify_page_title
+    assert actual_title == expected_title, (
+    ...<2 lines>...
+    )
+AssertionError: Title mismatch. Expected: 'GUVI | Learn to code in your native language', Actual: 'HCL GUVI | Learn to code in your native language'
+assert 'HCL GUVI | Learn to code in your native language' == 'GUVI | Learn to code in your native language'
+  
+  [0m[91m- GUVI | Learn to code in your native language[39;49;00m[90m[39;49;00m
+  [92m+ HCL GUVI | Learn to code in your native language[39;49;00m[90m[39;49;00m
+  ? ++++[90m[39;49;00m
+2026-11-29 14:19:27 - INFO - GUVI application launched successfully
+2026-11-29 14:19:27 - INFO - Login button is visible
+2026-11-29 14:19:27 - INFO - Login button is clickable
+2026-11-29 14:19:27 - INFO - Login button clicked successfully
+2026-11-29 14:19:30 - INFO - Full URL: https://www.guvi.in/sign-in/?sourceUri=http%3A%2F%2Fwww.guvi.in%2F
+2026-11-29 14:19:30 - INFO - Expected URL: https://www.guvi.in/sign-in/
+2026-11-29 14:19:30 - INFO - Actual base URL: https://www.guvi.in/sign-in/
+2026-11-29 14:19:30 - INFO - Login page URL verified successfully
+2026-11-29 14:19:30 - INFO - Login page loaded successfully
+2026-11-29 14:19:30 - INFO - TC03 PASSED: Login page verified
+2026-11-29 14:19:36 - INFO - GUVI application launched successfully
+2026-11-29 14:19:36 - INFO - Sign-Up button is visible
+2026-11-29 14:19:36 - INFO - Sign-Up button is clickable
+2026-11-29 14:19:37 - INFO - Sign-Up button clicked successfully
+2026-11-29 14:19:40 - INFO - Full URL: https://www.guvi.in/register/?sourceUri=http%3A%2F%2Fwww.guvi.in%2F
+2026-11-29 14:19:40 - INFO - Expected URL: https://www.guvi.in/register/
+2026-11-29 14:19:40 - INFO - Actual base URL: https://www.guvi.in/register/
+2026-11-29 14:19:40 - INFO - TC04 PASSED: Sign-Up button verified
+2026-11-29 14:19:46 - INFO - GUVI application launched successfully
+2026-11-29 14:19:46 - INFO - Sign-Up button clicked successfully
+2026-11-29 14:19:50 - INFO - Full URL: https://www.guvi.in/register/?sourceUri=http%3A%2F%2Fwww.guvi.in%2F
+2026-11-29 14:19:50 - INFO - Expected URL: https://www.guvi.in/register/
+2026-11-29 14:19:50 - INFO - Actual base URL: https://www.guvi.in/register/
+2026-11-29 14:19:50 - INFO - Registration page URL verified
+2026-11-29 14:19:51 - INFO - Registration page loaded successfully
+2026-11-29 14:19:51 - INFO - TC05 PASSED: Registration page verified
+2026-11-29 14:19:56 - INFO - GUVI application launched successfully
+2026-11-29 14:19:56 - INFO - Courses menu is visible and enabled
+2026-11-29 14:19:56 - INFO - LIVE Classes menu is visible and enabled
+2026-11-29 14:19:57 - INFO - Practice menu is visible and enabled
+2026-11-29 14:19:57 - INFO - TC08 PASSED: Navigation menus verified
+2026-11-29 14:20:02 - INFO - GUVI application launched successfully
+2026-11-29 14:20:13 - INFO - Dobby GUVI Assistant is visible
+2026-11-29 14:20:13 - INFO - TC09 PASSED: Dobby Assistant verified
+2026-11-29 14:20:18 - INFO - GUVI application launched successfully
+2026-11-29 14:20:22 - INFO - Navigated to login page
+2026-11-29 14:20:23 - INFO - Email entered successfully
+2026-11-29 14:20:23 - INFO - Password entered successfully
+2026-11-29 14:20:23 - INFO - Login button clicked successfully
+2026-11-29 14:20:25 - INFO - User profile icon is visible
+2026-11-29 14:20:25 - INFO - Redirected URL: https://www.guvi.in/
+2026-11-29 14:20:25 - INFO - TC06 PASSED: User logged in successfully
+2026-11-29 14:20:30 - INFO - GUVI application launched successfully
+2026-11-29 14:20:34 - INFO - Navigated to login page
+2026-11-29 14:20:34 - INFO - Invalid email entered
+2026-11-29 14:20:34 - INFO - Invalid password entered
+2026-11-29 14:20:34 - INFO - Login button clicked successfully
+2026-11-29 14:20:35 - INFO - Error message: Incorrect Email or Password
+2026-11-29 14:20:35 - INFO - User remains on login page
+2026-11-29 14:20:35 - INFO - TC07 PASSED: Invalid login rejected
+2026-11-29 14:20:41 - INFO - GUVI application launched successfully
+2026-11-29 14:20:45 - INFO - Navigated to login page
+2026-11-29 14:20:45 - INFO - Valid credentials entered
+2026-11-29 14:20:45 - INFO - Login button clicked successfully
+2026-11-29 14:20:47 - INFO - User logged in successfully
+2026-11-29 14:20:47 - INFO - Profile menu opened successfully
+2026-11-29 14:20:47 - INFO - Logout button clicked successfully
+2026-11-29 14:20:48 - INFO - Profile icon is no longer visible
+2026-11-29 14:20:48 - INFO - Redirected URL: https://www.guvi.in/
+2026-11-29 14:20:48 - INFO - Login and Sign-Up buttons are visible
+2026-11-29 14:20:48 - INFO - TC10 PASSED: User logged out successfully
