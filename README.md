@@ -1,6 +1,3 @@
-Below is the complete **README.md** documentation for your GUVI EdTech Web Application Automation project, considering that you have successfully automated all 10 test cases and all scenarios have passed.
-
-Create a file named `README.md` in your project root directory and copy and paste the entire content below.
 
 # Automation Testing of GUVI EdTech Web Application
 
